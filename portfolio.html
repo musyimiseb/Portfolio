@@ -292,6 +292,35 @@
     }
     .about-intro em { font-style: italic; color: var(--accent); }
 
+    /* confidentiality note */
+    .confidential-note {
+      margin: 0 0 2.5rem;
+      padding: 1.35rem 1.5rem;
+      display: flex;
+      align-items: flex-start;
+      gap: 1rem;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-left: 2px solid var(--accent);
+      border-radius: 2px;
+      font-size: 0.97rem;
+      line-height: 1.6;
+      color: var(--ink-dim);
+    }
+    .confidential-note i {
+      color: var(--accent);
+      font-size: 0.85rem;
+      padding-top: 0.35rem;
+      flex-shrink: 0;
+    }
+    .confidential-note strong { color: var(--ink); font-weight: 500; }
+    .confidential-note a {
+      color: var(--accent);
+      border-bottom: 1px solid currentColor;
+      transition: opacity 0.2s;
+    }
+    .confidential-note a:hover { opacity: 0.75; }
+
     /* projects */
     .projects-grid {
       display: grid;
@@ -727,19 +756,30 @@
           <div class="section-head-top">
             <span class="section-num">01</span>
             <span class="section-label">Selected work</span>
-            <span class="section-meta">Projects</span>
+            <span class="section-meta">05 Projects</span>
           </div>
           <h2 class="section-title section-title-lg">
-            Design, develop, <em>dominate</em>.
+            Design, Develop, <em>Dominate</em>.
           </h2>
         </header>
 
-        <p class="about-intro reveal"><strong>A project in mind?</strong>I take raw ideas, map out clean user journeys, and turn them into high-converting web platforms. From the first wireframe to the final line of code, everything is built with one goal: making your brand impossible to ignore.
+        <p class="about-intro reveal"><strong>A project in mind?</strong> I take raw ideas, map out clean user journeys, and turn them into high-converting web platforms. From the first wireframe to the final line of code, everything is built with one goal: making your brand impossible to ignore.
         </p>
+
+        <!-- confidentiality note (now at the top) -->
+        <aside class="confidential-note reveal">
+          <i class="fas fa-lock" aria-hidden="true"></i>
+          <p>
+            <strong>A note on the work shown:</strong> several projects I've built are under
+            client confidentiality agreements and can't be displayed publicly. If you'd like
+            to see more relevant work — or a walkthrough of something closer to what you
+            need — <a href="contact.html">get in touch</a> and I'll happily share them.
+          </p>
+        </aside>
 
         <div class="projects-grid">
 
-          <!-- project 1 -->
+          <!-- project 01 -->
           <article class="project-card reveal">
             <div class="project-media">
               <img src="img/orderpartske.jpg"
@@ -759,30 +799,30 @@
                 for the Kenyan market.
               </p>
               <div class="project-tags">
-                  <span>Vercel</span>
-                  <span>eCommerce</span>
-                  <span>Front End</span>
-                  <span>Render</span>
-                  <span>MongoDB</span>
-               </div>
+                <span>Vercel</span>
+                <span>eCommerce</span>
+                <span>Front End</span>
+                <span>Render</span>
+                <span>MongoDB</span>
+              </div>
               <a class="project-link" href="https://orderpartskenya.onrender.com" target="_blank" rel="noopener">
                 Live view <i class="fas fa-arrow-right"></i>
               </a>
             </div>
           </article>
-          
-          <!-- project 2 -->
-           <article class="project-card reveal">
+
+          <!-- project 02 -->
+          <article class="project-card reveal">
             <div class="project-media">
               <img src="img/wildsteps.jpg"
-                   alt="Wildsteps Ke — site screenshot"
+                   alt="Wildsteps Expeditions — site screenshot"
                    loading="lazy"
                    onerror="this.parentElement.classList.add('is-missing')">
             </div>
             <div class="project-body">
               <div class="project-meta">
                 <span class="project-num">02</span>
-                <span class="project-type">Travel and Tourism</span>
+                <span class="project-type">Travel &amp; Tourism</span>
               </div>
               <h3><a href="https://wildsteps.vercel.app" target="_blank" rel="noopener">Wildsteps Expeditions</a></h3>
               <p class="project-desc">
@@ -793,6 +833,7 @@
               <div class="project-tags">
                 <span>Tourism</span>
                 <span>Travel</span>
+                <span>Front End</span>
               </div>
               <a class="project-link" href="https://wildsteps.vercel.app" target="_blank" rel="noopener">
                 Live view <i class="fas fa-arrow-right"></i>
@@ -800,39 +841,107 @@
             </div>
           </article>
 
-          <!-- project 3 -->
-<article class="project-card reveal">
-  <div class="project-media">
-    <img src="img/NBODAPPERS.jpg"
-         alt="NBO DAPPERS — site screenshot"
-         loading="lazy"
-         onerror="this.parentElement.classList.add('is-missing')">
-  </div>
-  <div class="project-body">
-    <div class="project-meta">
-      <span class="project-num">03</span>
-      <span class="project-type">E-commerce · Fashion Retail</span>
-    </div>
-    <h3><a href="https://nbodappers.vercel.app" target="_blank" rel="noopener">NBO DAPPERS</a></h3>
-    <p class="project-desc">
-      A custom-built storefront for a Nairobi streetwear brand selling New Era fitted caps,
-      heavyweight tees and clean kicks. Built around a WhatsApp-first ordering flow, product
-      gallery, size selection, live cart and one-tap checkout straight into chat, paired with
-      a sharp, editorial layout, category filtering and instant search so shoppers can find
-      the drop they want in seconds.
-    </p>
-    <div class="project-tags">
-      <span>E-commerce</span>
-      <span>Streetwear</span>
-      <span>WhatsApp</span>
-      <span>Kenya</span>
-    </div>
-    <a class="project-link" href="https://nbodappers.vercel.app" target="_blank" rel="noopener">
-      Live view <i class="fas fa-arrow-right"></i>
-    </a>
-  </div>
-</article>
+          <!-- project 03 -->
+          <article class="project-card reveal">
+            <div class="project-media">
+              <img src="img/NBODAPPERS.jpg"
+                   alt="NBO DAPPERS — site screenshot"
+                   loading="lazy"
+                   onerror="this.parentElement.classList.add('is-missing')">
+            </div>
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="project-num">03</span>
+                <span class="project-type">E-commerce · Fashion Retail</span>
+              </div>
+              <h3><a href="https://nbodappers.vercel.app" target="_blank" rel="noopener">NBO DAPPERS</a></h3>
+              <p class="project-desc">
+                A custom-built storefront for a Nairobi streetwear brand selling New Era fitted caps,
+                heavyweight tees and clean kicks. Built around a WhatsApp-first ordering flow, product
+                gallery, size selection, live cart and one-tap checkout straight into chat, paired with
+                a sharp, editorial layout, category filtering and instant search so shoppers can find
+                the drop they want in seconds.
+              </p>
+              <div class="project-tags">
+                <span>E-commerce</span>
+                <span>Streetwear</span>
+                <span>WhatsApp</span>
+                <span>Kenya</span>
+              </div>
+              <a class="project-link" href="https://nbodappers.vercel.app" target="_blank" rel="noopener">
+                Live view <i class="fas fa-arrow-right"></i>
+              </a>
+            </div>
+          </article>
+
+          <!-- project 04 — Model Portfolio -->
+          <article class="project-card reveal">
+            <div class="project-media">
+              <img src="img/modelportfolio.jpg"
+                   alt="Model Portfolio — site screenshot"
+                   loading="lazy"
+                   onerror="this.parentElement.classList.add('is-missing')">
+            </div>
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="project-num">04</span>
+                <span class="project-type">Creative · Portfolio</span>
+              </div>
+           
+              <h3><a href="julietbosibori.netlify.app" target="_blank" rel="noopener">Model Portfolio</a></h3>
+              <p class="project-desc">
+                A portfolio website built for a fashion model ,an editorial, image-first layout
+                designed to put the work front and centre. A full-screen cover, a filterable
+                gallery grouped by shoot, lightbox viewing, a short bio and stats section, and a
+                booking flow that funnels enquiries straight to WhatsApp or email. Fully
+                responsive, so the portfolio looks sharp on a phone between castings.
+              </p>
+              <div class="project-tags">
+                <span>Portfolio</span>
+                <span>Gallery</span>
+                <span>Creative</span>
+                <span>Responsive</span>
+                <span>Front End</span>
+              </div>
+              <a class="project-link" href="#" target="_blank" rel="noopener">
+                Live view <i class="fas fa-arrow-right"></i>
+              </a>
+            </div>
+          </article>
           
+          <!-- project 05 -->
+          <article class="project-card reveal">
+            <div class="project-media">
+              <img src="img/lumeandlink.jpg"
+                   alt="Lume &amp; Link — online jewellery store screenshot"
+                   loading="lazy"
+                   onerror="this.parentElement.classList.add('is-missing')">
+            </div>
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="project-num">05</span>
+                <span class="project-type">E-commerce · Jewellery</span>
+              </div>
+            
+              <h3><a href="https://lumeandlink-ke.vercel.app" target="_blank" rel="noopener">Lume &amp; Link</a></h3>
+              <p class="project-desc">
+                An online store selling jewellery, built to let the pieces do the talking. A clean
+                product gallery, category browsing, detailed product views and a smooth cart-to-checkout
+                flow make it easy for customers to find a piece they love and buy it without friction,
+                all wrapped in a minimal, elegant layout that stays fast on mobile.
+              </p>
+              <div class="project-tags">
+                <span>E-commerce</span>
+                <span>Jewellery</span>
+                <span>Online Store</span>
+                <span>Front End</span>
+              </div>
+              <a class="project-link" href="#" target="_blank" rel="noopener">
+                Live view <i class="fas fa-arrow-right"></i>
+              </a>
+            </div>
+          </article>
+
         </div>
 
         <div class="work-cta reveal">
